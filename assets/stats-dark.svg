@@ -17,40 +17,40 @@
 
   <!-- Header -->
   <circle cx="34" cy="24" r="4" fill="#3fb950"/>
-  <text x="46" y="28.5" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">GitHub 实时概览</text>
-  <text x="150" y="28" class="mono" font-size="11" fill="#8b949e">·  按原创公开仓库自动统计</text>
+  <text x="46" y="28.5" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">仓库概况</text>
+  <text x="112" y="28" class="mono" font-size="11" fill="#8b949e">·  按原创公开仓库自动统计</text>
   <text x="1172" y="28" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Updated via Actions · 2026-12-19</text>
 
   <!-- Metrics Grid -->
     <g transform="translate(28.0, 48)">
       <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">原创公开仓库</text>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">原创仓库</text>
       <text id="metric-own" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">13</text>
-      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">不含 Fork 与主页仓库</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">不含 Fork 和主页</text>
     </g>
     <g transform="translate(259.6, 48)">
       <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">公开仓库总数</text>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">公开仓库</text>
       <text id="metric-public" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">23</text>
       <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">含 9 个 Fork</text>
     </g>
     <g transform="translate(491.2, 48)">
       <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">累计 Stars</text>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">Stars</text>
       <text id="metric-stars" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">10</text>
-      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">来自所有公开仓库</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">谢谢点星</text>
     </g>
     <g transform="translate(722.8, 48)">
       <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">累计 Forks</text>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">Forks</text>
       <text id="metric-forks" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">8</text>
-      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">社区复用与二次开发</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">随便拿去改</text>
     </g>
     <g transform="translate(954.4, 48)">
       <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
       <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">近一年贡献</text>
       <text id="metric-contrib" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">206</text>
-      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">GitHub · 自 2022 年</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">自 2022 年</text>
     </g>
 
   <!-- Language Bar -->

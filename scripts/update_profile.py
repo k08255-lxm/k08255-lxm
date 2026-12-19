@@ -217,15 +217,15 @@ def render_stats_svg(theme_name: str, metrics: dict, languages: list[tuple[str, 
     w, h = 1200, 212
 
     metric_items = [
-        ("metric-own", "原创公开仓库", str(metrics["own_repos"]), "不含 Fork 与主页仓库"),
-        ("metric-public", "公开仓库总数", str(metrics["public_repos"]), f"含 {metrics['fork_repos']} 个 Fork"),
-        ("metric-stars", "累计 Stars", str(metrics["stars"]), "来自所有公开仓库"),
-        ("metric-forks", "累计 Forks", str(metrics["forks"]), "社区复用与二次开发"),
+        ("metric-own", "原创仓库", str(metrics["own_repos"]), "不含 Fork 和主页"),
+        ("metric-public", "公开仓库", str(metrics["public_repos"]), f"含 {metrics['fork_repos']} 个 Fork"),
+        ("metric-stars", "Stars", str(metrics["stars"]), "谢谢点星"),
+        ("metric-forks", "Forks", str(metrics["forks"]), "随便拿去改"),
         (
             "metric-contrib",
             "近一年贡献",
             str(metrics["contributions"]) if metrics["contributions"] is not None else "—",
-            f"GitHub · 自 {metrics['since_year']} 年",
+            f"自 {metrics['since_year']} 年",
         ),
     ]
 
@@ -292,8 +292,8 @@ def render_stats_svg(theme_name: str, metrics: dict, languages: list[tuple[str, 
 
   <!-- Header -->
   <circle cx="34" cy="24" r="4" fill="{t['badge_dot']}"/>
-  <text x="46" y="28.5" class="sans" font-size="13.5" font-weight="600" fill="{t['text']}">GitHub 实时概览</text>
-  <text x="150" y="28" class="mono" font-size="11" fill="{t['muted']}">·  按原创公开仓库自动统计</text>
+  <text x="46" y="28.5" class="sans" font-size="13.5" font-weight="600" fill="{t['text']}">仓库概况</text>
+  <text x="112" y="28" class="mono" font-size="11" fill="{t['muted']}">·  按原创公开仓库自动统计</text>
   <text x="{w - 28}" y="28" text-anchor="end" class="mono" font-size="11" fill="{t['muted']}">Updated via Actions · {updated_date}</text>
 
   <!-- Metrics Grid -->
@@ -339,11 +339,11 @@ def render_projects_markdown(own_repos: list[dict], descriptions: dict[str, str]
     recent = sorted(recent_pool, key=lambda r: r.get("pushed_at", ""), reverse=True)[:5]
 
     lines = [
-        "### 🏆 热门与重点项目",
+        "### ⭐ 有几个 Star 的 / 顺手的项目",
         "",
-        "> 自动按 Stars、Forks 与最近活跃度排序，无需手动维护。",
+        "> 自动按 Star、Fork 和最近更新时间排的，以后新开仓库也不用手动改这里。",
         "",
-        "| 项目 | 简介 | 语言 | 最近更新 | Stars |",
+        "| 项目 | 是干啥的 | 语言 | 更新时间 | Stars |",
         "| :--- | :--- | :---: | :---: | :---: |",
     ]
     for r in featured:
@@ -353,9 +353,9 @@ def render_projects_markdown(own_repos: list[dict], descriptions: dict[str, str]
         lines.extend(
             [
                 "",
-                "### 🕒 最近活跃",
+                "### 🕒 最近在折腾",
                 "",
-                "| 项目 | 简介 | 语言 | 最近更新 | Stars |",
+                "| 项目 | 是干啥的 | 语言 | 更新时间 | Stars |",
                 "| :--- | :--- | :---: | :---: | :---: |",
             ]
         )
@@ -374,9 +374,9 @@ def render_projects_markdown(own_repos: list[dict], descriptions: dict[str, str]
             [
                 "",
                 f"<details>",
-                f"<summary><strong>📦 查看其余 {len(others)} 个原创公开仓库</strong></summary>",
+                f"<summary><strong>📦 其余 {len(others)} 个小仓库</strong></summary>",
                 "",
-                "| 项目 | 简介 | 语言 | 最近更新 | Stars |",
+                "| 项目 | 是干啥的 | 语言 | 更新时间 | Stars |",
                 "| :--- | :--- | :---: | :---: | :---: |",
             ]
         )
