@@ -49,7 +49,7 @@
     <g transform="translate(954.4, 48)">
       <rect width="217.6" height="82" rx="10" fill="#f6f8fa" stroke="#e2e8f0" stroke-width="1"/>
       <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#57606a">近一年贡献</text>
-      <text id="metric-contrib" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#1f2328">205</text>
+      <text id="metric-contrib" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#1f2328">206</text>
       <text x="16" y="72" class="sans" font-size="10.5" fill="#57606a">GitHub · 自 2022 年</text>
     </g>
 
