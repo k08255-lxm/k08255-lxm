@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="k08255-lxm GitHub Stats">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="28" y="156" width="1144" height="10" rx="5"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="211" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="34" cy="24" r="4" fill="#3fb950"/>
+  <text x="46" y="28.5" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">GitHub 实时概览</text>
+  <text x="150" y="28" class="mono" font-size="11" fill="#8b949e">·  按原创公开仓库自动统计</text>
+  <text x="1172" y="28" text-anchor="end" class="mono" font-size="11" fill="#8b949e">Updated via Actions · 2026-12-19</text>
+
+  <!-- Metrics Grid -->
+    <g transform="translate(28.0, 48)">
+      <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">原创公开仓库</text>
+      <text id="metric-own" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">13</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">不含 Fork 与主页仓库</text>
+    </g>
+    <g transform="translate(259.6, 48)">
+      <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">公开仓库总数</text>
+      <text id="metric-public" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">23</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">含 9 个 Fork</text>
+    </g>
+    <g transform="translate(491.2, 48)">
+      <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">累计 Stars</text>
+      <text id="metric-stars" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">10</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">来自所有公开仓库</text>
+    </g>
+    <g transform="translate(722.8, 48)">
+      <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">累计 Forks</text>
+      <text id="metric-forks" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">8</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">社区复用与二次开发</text>
+    </g>
+    <g transform="translate(954.4, 48)">
+      <rect width="217.6" height="82" rx="10" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="12" font-weight="500" fill="#8b949e">近一年贡献</text>
+      <text id="metric-contrib" x="16" y="56" class="sans" font-size="27" font-weight="700" fill="#f0f6fc">205</text>
+      <text x="16" y="72" class="sans" font-size="10.5" fill="#8b949e">GitHub · 自 2022 年</text>
+    </g>
+
+  <!-- Language Bar -->
+  <g clip-path="url(#barClip)">
+    <rect x="28" y="156" width="1144" height="10" fill="#21262d"/>
+      <rect x="28.00" y="156" width="352.00" height="10" fill="#f1e05a"/>
+      <rect x="380.00" y="156" width="264.00" height="10" fill="#3572A5"/>
+      <rect x="644.00" y="156" width="264.00" height="10" fill="#89e051"/>
+      <rect x="908.00" y="156" width="88.00" height="10" fill="#00ADD8"/>
+      <rect x="996.00" y="156" width="88.00" height="10" fill="#e34c26"/>
+      <rect x="1084.00" y="156" width="88.00" height="10" fill="#A97BFF"/>
+  </g>
+
+  <!-- Language Legend -->
+    <g transform="translate(28.0, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#f1e05a"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">JavaScript <tspan fill="#8b949e">30.8% (4)</tspan></text>
+    </g>
+    <g transform="translate(218.7, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#3572A5"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">Python <tspan fill="#8b949e">23.1% (3)</tspan></text>
+    </g>
+    <g transform="translate(409.3, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#89e051"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">Shell <tspan fill="#8b949e">23.1% (3)</tspan></text>
+    </g>
+    <g transform="translate(600.0, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#00ADD8"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">Go <tspan fill="#8b949e">7.7% (1)</tspan></text>
+    </g>
+    <g transform="translate(790.7, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#e34c26"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">HTML <tspan fill="#8b949e">7.7% (1)</tspan></text>
+    </g>
+    <g transform="translate(981.3, 186)">
+      <circle cx="5" cy="-4" r="4.2" fill="#A97BFF"/>
+      <text x="15" y="0" class="mono" font-size="11.5" fill="#f0f6fc">Kotlin <tspan fill="#8b949e">7.7% (1)</tspan></text>
+    </g>
+</svg>
